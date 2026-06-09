@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# 项目特定
+logs/
+output/
+*.db
+*.sqlite
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
